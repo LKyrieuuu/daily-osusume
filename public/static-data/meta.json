@@ -1,5 +1,5 @@
 {
-  "today": "2026-12-26",
+  "today": "2026-12-27",
   "genres": [
     {
       "id": "citypop",
@@ -68,6 +68,15 @@
   ],
   "refresh_schedule": "08:00",
   "archives": [
+    {
+      "date": "2026-12-27",
+      "title": "下北泽与表参道的声景交错",
+      "subtitle": "Shimokitazawa to Omotesando",
+      "updated_at": "2026-12-27T11:30:47+08:00",
+      "ai_powered": false,
+      "track_count": 30,
+      "lead_cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b9/e6/bd/b9e6bd41-c0ab-7647-f4ca-816e26aa3012/825646350612.jpg/600x600bb.png"
+    },
     {
       "date": "2026-12-26",
       "title": "代官山唱片店今日推荐",
