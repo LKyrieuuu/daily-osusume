@@ -1,5 +1,5 @@
 {
-  "today": "2026-12-27",
+  "today": "2026-12-28",
   "genres": [
     {
       "id": "citypop",
@@ -68,6 +68,15 @@
   ],
   "refresh_schedule": "08:00",
   "archives": [
+    {
+      "date": "2026-12-28",
+      "title": "青山唱片架上的五色光影",
+      "subtitle": "Aoyama Five-Genre Selection",
+      "updated_at": "2026-12-28T11:56:32+08:00",
+      "ai_powered": false,
+      "track_count": 30,
+      "lead_cover": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/45/7a/31/457a3168-1b5f-c80d-9d52-6590812927e8/00094631422256.jpg/600x600bb.jpg"
+    },
     {
       "date": "2026-12-27",
       "title": "下北泽与表参道的声景交错",
