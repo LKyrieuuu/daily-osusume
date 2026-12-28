@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1.0" />
+  <title>Daily osusume · 9:16 Apple Liquid Glass Promo Poster</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: #06060a;
+      color: #f5f5f7;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .poster {
+      position: relative;
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 68px 64px 62px;
+    }
+
+    /* 背景层：AI 液态玻璃流光底图 + 层次暗角 */
+    .bg-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.03);
+      filter: saturate(118%) contrast(106%);
+      z-index: 0;
+    }
+
+    .bg-vignette {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 85% 42% at 50% 42%, rgba(250, 36, 60, 0.14) 0%, transparent 65%),
+        linear-gradient(180deg, rgba(6, 6, 10, 0.58) 0%, rgba(6, 6, 10, 0.18) 38%, rgba(6, 6, 10, 0.38) 72%, rgba(6, 6, 10, 0.78) 100%);
+      z-index: 1;
+    }
+
+    /* Apple Liquid Glass 核心材质 */
+    .liquid-glass {
+      position: relative;
+      background: linear-gradient(
+        145deg,
+        rgba(255, 255, 255, 0.17) 0%,
+        rgba(255, 255, 255, 0.055) 48%,
+        rgba(255, 255, 255, 0.11) 100%
+      );
+      backdrop-filter: saturate(200%) blur(34px);
+      -webkit-backdrop-filter: saturate(200%) blur(34px);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      box-shadow:
+        inset 0 1.5px 1px rgba(255, 255, 255, 0.5),
+        inset 0 -1px 1px rgba(255, 255, 255, 0.12),
+        inset 1px 0 1px rgba(255, 255, 255, 0.18),
+        0 24px 56px rgba(0, 0, 0, 0.45);
+    }
+
+    .layer { position: relative; z-index: 2; }
+
+    /* ========== 1. 顶部品牌眉标与主标题 ========== */
+    .header {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      height: 56px;
+      padding: 0 26px 0 12px;
+      border-radius: 999px;
+    }
+
+    .brand-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: linear-gradient(145deg, #ff5468 0%, #fa243c 100%);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      font-weight: 800;
+      color: #fff;
+      box-shadow: 0 6px 18px rgba(250, 36, 60, 0.48), inset 0 1px 1px rgba(255,255,255,0.5);
+    }
+
+    .brand-name {
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: #fff;
+    }
+
+    .brand-divider {
+      width: 1px;
+      height: 18px;
+      background: rgba(255, 255, 255, 0.28);
+    }
+
+    .brand-sub {
+      font-size: 18px;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.82);
+    }
+
+    .hero-headline {
+      font-size: 74px;
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      background: linear-gradient(180deg, #ffffff 10%, rgba(240, 240, 248, 0.86) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 10px 28px rgba(0, 0, 0, 0.45));
+    }
+
+    .hero-headline .accent-num {
+      background: linear-gradient(135deg, #ff7a8a 0%, #fa243c 55%, #ff9f7f 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-subline {
+      font-size: 24px;
+      font-weight: 500;
+      color: rgba(240, 240, 248, 0.78);
+      letter-spacing: 0.01em;
+    }
+
+    /* ========== 2. 中段主视觉：液态玻璃手机样机 + 悬浮大封面 ========== */
+    .showcase {
+      position: relative;
+      height: 676px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 6px 0;
+    }
+
+    /* 手机后方的弥散柔光 */
+    .phone-glow {
+      position: absolute;
+      width: 440px;
+      height: 440px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(250, 36, 60, 0.34) 0%, rgba(94, 92, 230, 0.24) 48%, transparent 74%);
+      filter: blur(42px);
+      z-index: 1;
+    }
+
+    /* 液态玻璃金属边框 iPhone 样机 */
+    .phone-frame {
+      position: relative;
+      z-index: 4;
+      width: 326px;
+      height: 662px;
+      border-radius: 52px;
+      padding: 12px;
+      background: linear-gradient(
+        145deg,
+        rgba(255, 255, 255, 0.36) 0%,
+        rgba(255, 255, 255, 0.1) 42%,
+        rgba(255, 255, 255, 0.22) 100%
+      );
+      backdrop-filter: blur(28px);
+      border: 1.5px solid rgba(255, 255, 255, 0.42);
+      box-shadow:
+        inset 0 2px 2px rgba(255, 255, 255, 0.65),
+        inset 0 -2px 3px rgba(0, 0, 0, 0.35),
+        0 38px 80px rgba(0, 0, 0, 0.68),
+        0 0 0 1px rgba(0, 0, 0, 0.35);
+    }
+
+    .phone-screen {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 41px;
+      overflow: hidden;
+      background: #0c0c0f;
+      box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+    }
+
+    .phone-screen img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+
+    .dynamic-island {
+      position: absolute;
+      top: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 88px;
+      height: 24px;
+      border-radius: 999px;
+      background: #050507;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.6), inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+      z-index: 6;
+    }
+
+    /* 悬浮的 4 张真实专辑封面液态玻璃卡片 */
+    .float-cover {
+      position: absolute;
+      z-index: 3;
+      width: 214px;
+      padding: 10px 10px 14px;
+      border-radius: 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .float-cover img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      border-radius: 18px;
+      object-fit: cover;
+      display: block;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.42);
+    }
+
+    .float-cover-cap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 4px;
+      font-size: 16px;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.92);
+    }
+
+    .float-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .fc-1 { top: 44px; left: 20px; transform: rotate(-7.5deg); }
+    .fc-2 { bottom: 42px; left: 32px; transform: rotate(5.5deg); z-index: 5; }
+    .fc-3 { top: 36px; right: 20px; transform: rotate(7deg); z-index: 5; }
+    .fc-4 { bottom: 52px; right: 28px; transform: rotate(-6deg); }
+
+    /* ========== 3. 四大核心功能 2x2 液态玻璃矩阵 ========== */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .feat-card {
+      border-radius: 28px;
+      padding: 26px 26px 24px;
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+    }
+
+    .feat-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 17px;
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 25px;
+      color: #fff;
+      box-shadow: inset 0 1.5px 1px rgba(255, 255, 255, 0.55), 0 10px 22px rgba(0, 0, 0, 0.3);
+    }
+
+    .fi-1 { background: linear-gradient(145deg, #ff5f74, #fa243c); }
+    .fi-2 { background: linear-gradient(145deg, #8b89ff, #5e5ce6); }
+    .fi-3 { background: linear-gradient(145deg, #ffb86c, #f07b3f); }
+    .fi-4 { background: linear-gradient(145deg, #43e29a, #24b47e); }
+
+    .feat-text {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .feat-title {
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: #fff;
+    }
+
+    .feat-desc {
+      font-size: 18.5px;
+      font-weight: 400;
+      color: rgba(242, 242, 248, 0.76);
+      line-height: 1.38;
+    }
+
+    /* ========== 4. 全网曲风流光药丸带 ========== */
+    .genre-ribbon {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .ribbon-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: nowrap;
+    }
+
+    .glass-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      height: 44px;
+      padding: 0 20px;
+      border-radius: 999px;
+      font-size: 19px;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.9);
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.05));
+      backdrop-filter: blur(22px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.42), 0 8px 20px rgba(0, 0, 0, 0.28);
+      white-space: nowrap;
+    }
+
+    .glass-tag.is-highlight {
+      background: linear-gradient(145deg, rgba(250, 36, 60, 0.34), rgba(250, 36, 60, 0.14));
+      border-color: rgba(255, 130, 148, 0.45);
+      color: #fff;
+    }
+
+    /* ========== 5. 底部扫码直达液态玻璃栏 ========== */
+    .footer-card {
+      border-radius: 34px;
+      padding: 26px 32px;
+      display: flex;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .qr-box {
+      width: 170px;
+      height: 170px;
+      padding: 10px;
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.96);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.4), inset 0 0 0 1px rgba(255, 255, 255, 0.8);
+      flex-shrink: 0;
+    }
+
+    .qr-box img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      border-radius: 12px;
+    }
+
+    .footer-copy {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .footer-title {
+      font-size: 34px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #fff;
+    }
+
+    .footer-url {
+      display: inline-flex;
+      align-items: center;
+      align-self: flex-start;
+      padding: 8px 18px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.11);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      font-family: "SF Mono", Menlo, monospace;
+      font-size: 20px;
+      font-weight: 600;
+      color: #fff;
+      letter-spacing: 0.01em;
+    }
+
+    .footer-meta {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      font-size: 18px;
+      color: rgba(240, 240, 248, 0.72);
+    }
+
+    .src-dots {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+  </style>
+</head>
+<body>
+  <div class="poster">
+    <img class="bg-img" src="./assets/bg.jpg" alt="" />
+    <div class="bg-vignette"></div>
+
+    <!-- 1. 顶部品牌与主标题 -->
+    <header class="header layer">
+      <div class="brand-pill liquid-glass">
+        <span class="brand-badge">♪</span>
+        <span class="brand-name">Daily osusume</span>
+        <span class="brand-divider"></span>
+        <span class="brand-sub">每日 08:00 自动更新</span>
+      </div>
+
+      <h1 class="hero-headline">
+        今天听什么，<br />
+        <span class="accent-num">30 首</span>刚刚好
+      </h1>
+
+      <p class="hero-subline">
+        聚合 Apple Music × 网易云 × QQ 音乐 · 也支持输入任意词条全网定制
+      </p>
+    </header>
+
+    <!-- 2. 中段主视觉：悬浮液态玻璃手机样机 + 4 张真实专辑大封面 -->
+    <section class="showcase layer">
+      <div class="phone-glow"></div>
+
+      <div class="float-cover liquid-glass fc-1">
+        <img src="./assets/cover_1.jpg" alt="" />
+        <div class="float-cover-cap">
+          <span>City Pop</span>
+          <span class="float-dot" style="background:#ff9f7f"></span>
+        </div>
+      </div>
+
+      <div class="float-cover liquid-glass fc-2">
+        <img src="./assets/cover_2.jpg" alt="" />
+        <div class="float-cover-cap">
+          <span>日系 R&amp;B</span>
+          <span class="float-dot" style="background:#da8cff"></span>
+        </div>
+      </div>
+
+      <div class="phone-frame">
+        <div class="phone-screen">
+          <div class="dynamic-island"></div>
+          <img src="./assets/mobile_screen.png" alt="Daily osusume 手机端实机界面" />
+        </div>
+      </div>
+
+      <div class="float-cover liquid-glass fc-3">
+        <img src="./assets/cover_3.jpg" alt="" />
+        <div class="float-cover-cap">
+          <span>三端共振</span>
+          <span class="float-dot" style="background:#ffd166"></span>
+        </div>
+      </div>
+
+      <div class="float-cover liquid-glass fc-4">
+        <img src="./assets/cover_4.jpg" alt="" />
+        <div class="float-cover-cap">
+          <span>动漫 OST</span>
+          <span class="float-dot" style="background:#ff6b81"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 核心功能 2x2 液态玻璃矩阵 -->
+    <section class="features-grid layer">
+      <div class="feat-card liquid-glass">
+        <div class="feat-icon fi-1">✦</div>
+        <div class="feat-text">
+          <div class="feat-title">三端每日 30 首</div>
+          <div class="feat-desc">Apple · 网易云 · QQ 跨平台共振去重</div>
+        </div>
+      </div>
+
+      <div class="feat-card liquid-glass">
+        <div class="feat-icon fi-2">⌕</div>
+        <div class="feat-text">
+          <div class="feat-title">全网自由定制</div>
+          <div class="feat-desc">输入脑海任意词条，不限曲风实时推荐</div>
+        </div>
+      </div>
+
+      <div class="feat-card liquid-glass">
+        <div class="feat-icon fi-3">▶</div>
+        <div class="feat-text">
+          <div class="feat-title">大封面 30s 试听</div>
+          <div class="feat-desc">Apple Music 美学，列表 / 大图随心切换</div>
+        </div>
+      </div>
+
+      <div class="feat-card liquid-glass">
+        <div class="feat-icon fi-4">↗</div>
+        <div class="feat-text">
+          <div class="feat-title">一键直达原 App</div>
+          <div class="feat-desc">手机直接唤起三端软件听完整版</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 曲风覆盖流光药丸带 -->
+    <section class="genre-ribbon layer">
+      <div class="ribbon-row">
+        <span class="glass-tag is-highlight">✦ City Pop</span>
+        <span class="glass-tag">日系 Jazz</span>
+        <span class="glass-tag">日系 R&amp;B</span>
+        <span class="glass-tag">J-Pop</span>
+        <span class="glass-tag">动漫 Anisong</span>
+      </div>
+      <div class="ribbon-row">
+        <span class="glass-tag">华语流行</span>
+        <span class="glass-tag">港乐经典</span>
+        <span class="glass-tag">欧美流行</span>
+        <span class="glass-tag">K-Pop</span>
+        <span class="glass-tag">摇滚</span>
+        <span class="glass-tag">电子</span>
+        <span class="glass-tag">古典</span>
+      </div>
+    </section>
+
+    <!-- 5. 底部扫码直达液态玻璃栏 -->
+    <footer class="footer-card liquid-glass layer">
+      <div class="qr-box">
+        <img src="./assets/qr.png" alt="扫码访问 Daily osusume" />
+      </div>
+      <div class="footer-copy">
+        <div class="footer-title">扫码免费听 · 打开即用</div>
+        <div class="footer-url">lkyrieuuu.github.io/daily-osusume</div>
+        <div class="footer-meta">
+          <span class="src-dots">
+            <span class="float-dot" style="background:#fa243c"></span>
+            <span class="float-dot" style="background:#e60026"></span>
+            <span class="float-dot" style="background:#31c27c"></span>
+          </span>
+          <span>免登录 · 往期日历 · 收藏导出 · 手机桌面全适配</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
