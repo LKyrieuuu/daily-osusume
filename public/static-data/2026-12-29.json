@@ -1,0 +1,1279 @@
+{
+  "date": "2026-12-29",
+  "title": "下北泽与表参道的声景交错",
+  "subtitle": "Shimokitazawa to Omotesando",
+  "editorial_note": "一边是独立乐队与动漫名曲的锋利吉他，一边是 City Pop 与日系 R&B 的丝绒低音，构成今日最迷人的日系听觉拼图。",
+  "source_stats": {
+    "apple": {
+      "count": 260,
+      "ok": true
+    },
+    "netease": {
+      "count": 130,
+      "ok": true
+    },
+    "qq": {
+      "count": 100,
+      "ok": true
+    },
+    "merged_candidates": 357,
+    "resonance_tracks": 19,
+    "playable_previews": 30,
+    "used_fallback": false
+  },
+  "ai_powered": false,
+  "tracks": [
+    {
+      "track_key": "亜蘭知子::midnightpretenders",
+      "title": "Midnight Pretenders",
+      "artist": "亜蘭知子",
+      "display_artist": "亜蘭知子",
+      "album": "浮遊空間",
+      "release_year": "1983",
+      "genre": "citypop",
+      "sub_genres": [],
+      "sources": [
+        "apple",
+        "netease"
+      ],
+      "source_ranks": {
+        "apple": {
+          "rank": 18,
+          "chart": "Apple Music 流派精选"
+        },
+        "netease": {
+          "rank": 19,
+          "chart": "网易云流派精选"
+        }
+      },
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cd/4e/ea/cd4eeac8-b592-e933-6b6b-f928afab15ae/mzi.rjmkypgd.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/f1/19/20f1190f-5157-6e6c-c790-30ce193899d5/mzaf_9594880718756910998.plus.aac.p.m4a",
+      "duration_ms": 345206,
+      "anime_title": "",
+      "links": {
+        "apple": "https://music.apple.com/jp/album/midnight-pretenders/339700770?i=339701060&uo=4",
+        "netease": "https://music.163.com/#/song?id=1931647404",
+        "qq": "https://y.qq.com/n/ryqq/search?w=Midnight%20Pretenders%20%E4%BA%9C%E8%98%AD%E7%9F%A5%E5%AD%90",
+        "apple_direct": true,
+        "netease_direct": true,
+        "qq_direct": false
+      },
+      "resonance_score": 149.35,
+      "review_text": "1983 年昭和黄金期经典，冷艳迷离的合成器贝斯与深夜霓虹氛围。双平台同步推荐的热门之选。",
+      "arrangement_note": "清脆切分电吉他 · 暖色调 Rhodes 电钢",
+      "moods": [
+        "深夜微醺",
+        "复古浪漫"
+      ]
+    },
+    {
+      "track_key": "sirup::loop",
+      "title": "LOOP",
+      "artist": "SIRUP",
+      "display_artist": "SIRUP",
+      "album": "FEEL GOOD",
+      "release_year": "2018",
+      "genre": "j_rnb",
+      "sub_genres": [],
+      "sources": [
+        "apple",
+        "netease"
+      ],
+      "source_ranks": {
+        "apple": {
+          "rank": 18,
+          "chart": "Apple Music 流派精选"
+        },
+        "netease": {
+          "rank": 28,
+          "chart": "网易云流派精选"
+        }
+      },
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/3e/53/203e53d0-da9d-2a6b-a57a-45b18b07f8a0/ANTCD-31757.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/1b/10/1f1b10ae-aa9b-04c8-78eb-bc4939747b75/mzaf_15345417963371399245.plus.aac.p.m4a",
+      "duration_ms": 306760,
+      "anime_title": "",
+      "links": {
+        "apple": "https://music.apple.com/jp/album/loop/1459412495?i=1459412566&uo=4",
+        "netease": "https://music.163.com/#/song?id=1294889933",
+        "qq": "https://y.qq.com/n/ryqq/search?w=LOOP%20SIRUP",
+        "apple_direct": true,
+        "netease_direct": true,
+        "qq_direct": false
+      },
+      "resonance_score": 146.43,
+      "review_text": "大阪都会 Neo-Soul 与律动感极强的低频 Groove。双平台同步推荐的热门之选。",
+      "arrangement_note": "丝滑 Neo-Soul 假音 · 温暖电钢铺底",
+      "moods": [
+        "深夜微醺",
+        "都市兜风"
+      ]
+    },
+    {
+      "track_key": "米津玄師::春が灯り",
+      "title": "春が灯り - When Spring Glows",
+      "artist": "米津玄師",
+      "display_artist": "米津玄師",
+      "album": "春が灯り - When Spring Glows - Single",
+      "release_year": "2026",
+      "genre": "jpop",
+      "sub_genres": [
+        "anisong"
+      ],
+      "sources": [
+        "apple",
+        "netease",
+        "qq"
+      ],
+      "source_ranks": {
+        "apple": {
+          "rank": 1,
+          "chart": "Apple Music JP Top"
+        },
+        "netease": {
+          "rank": 2,
+          "chart": "网易云ACG音乐榜"
+        },
+        "qq": {
+          "rank": 1,
+          "chart": "QQ音乐日本榜"
+        }
+      },
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/03/89/56038996-1e40-e889-59f4-1a63dadca668/4547366871708.jpg/600x600bb.png",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e4/30/36/e430362c-bf4c-2e68-3b12-4d65ce058eab/mzaf_15300461256819319216.plus.aac.p.m4a",
+      "duration_ms": 204846,
+      "anime_title": "",
+      "links": {
+        "apple": "https://music.apple.com/jp/album/%E6%98%A5%E3%81%8C%E7%81%AF%E3%82%8A-when-spring-glows/6843904842?i=6843905102&uo=2",
+        "netease": "https://music.163.com/#/song?id=3470384316",
+        "qq": "https://y.qq.com/n/ryqq/songDetail/001sYudk2vDSwI",
+        "apple_direct": true,
+        "netease_direct": true,
+        "qq_direct": true
+      },
+      "resonance_score": 190.01,
+      "review_text": "2026 年新鲜释出的热门新曲，极具辨识度的音色美学与精密结构，当代 J-Pop 的标杆之作。三大平台同时上榜共振，今日必听。",
+      "arrangement_note": "细腻叙事人声 · 宏大弦乐与电子纹理",
+      "moods": [
+        "雨夜漫步",
+        "深夜微醺"
+      ]
+    },
+    {
+      "track_key": "yoasobi::咲き誇れ",
+      "title": "咲き誇れ",
+      "artist": "YOASOBI",
+      "display_artist": "YOASOBI",
+      "album": "咲き誇れ - Single",
+      "release_year": "2026",
+      "genre": "anisong",
+      "sub_genres": [
+        "jpop"
+      ],
+      "sources": [
+        "apple",
+        "qq"
+      ],
+      "source_ranks": {
+        "apple": {
+          "rank": 21,
+          "chart": "Apple Music JP Top"
+        },
+        "qq": {
+          "rank": 24,
+          "chart": "QQ音乐日本榜"
+        }
+      },
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/32/9e/7a329e90-a8e5-cc05-4a8f-142811b9b095/885288733761.jpg/600x600bb.png",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/71/f2/b171f271-d59b-59d1-9b82-1a41c311765d/mzaf_13682368395713803404.plus.aac.p.m4a",
+      "duration_ms": 246000,
+      "anime_title": "",
+      "links": {
+        "apple": "https://music.apple.com/jp/album/%E5%92%B2%E3%81%8D%E8%AA%87%E3%82%8C/6817668875?i=6817668876&uo=2",
+        "netease": "https://music.163.com/#/search/m/?s=%E5%92%B2%E3%81%8D%E8%AA%87%E3%82%8C%20YOASOBI&type=1",
+        "qq": "https://y.qq.com/n/ryqq/songDetail/000Zwe3n2DjIZ8",
+        "apple_direct": true,
+        "netease_direct": false,
+        "qq_direct": true
+      },
+      "resonance_score": 148.58,
+      "review_text": "2026 年新鲜释出的热门新曲，疾走感钢琴与紧凑电子节拍，把轻小说情绪推向高燃顶点。双平台同步推荐的热门之选。",
+      "arrangement_note": "热血摇滚编曲 · 令人上头的节奏钩子",
+      "moods": [
+        "燃系番剧",
+        "都市兜风"
+      ]
+    },
+    {
+      "track_key": "渡辺貞夫::マイ・ディア・ライフ",
+      "title": "マイ・ディア・ライフ",
+      "artist": "渡辺貞夫",
+      "display_artist": "渡辺貞夫",
+      "album": "MY DEAR LIFE (マイ・ディア・ライフ)",
+      "release_year": "1977",
+      "genre": "j_jazz",
+      "sub_genres": [],
+      "sources": [
+        "apple"
+      ],
+      "source_ranks": {
+        "apple": {
+          "rank": 21,
+          "chart": "Apple Music 流派精选"
+        }
+      },
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/20/b9/2d/mzi.blbsazwy.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/0a/a1/f10aa1c7-0a7a-9a42-79bd-c4cb02c53ed9/mzaf_6368541477152869342.plus.aac.p.m4a",
+      "duration_ms": 352502,
+      "anime_title": "",
+      "links": {
+        "apple": "https://music.apple.com/jp/album/%E3%83%9E%E3%82%A4-%E3%83%87%E3%82%A3%E3%82%A2-%E3%83%A9%E3%82%A4%E3%83%95/276693242?i=276693542&uo=4",
+        "netease": "https://music.163.com/#/search/m/?s=%E3%83%9E%E3%82%A4%E3%83%BB%E3%83%87%E3%82%A3%E3%82%A2%E3%83%BB%E3%83%A9%E3%82%A4%E3%83%95%20%E6%B8%A1%E8%BE%BA%E8%B2%9E%E5%A4%AB&type=1",
+        "qq": "https://y.qq.com/n/ryqq/search?w=%E3%83%9E%E3%82%A4%E3%83%BB%E3%83%87%E3%82%A3%E3%82%A2%E3%83%BB%E3%83%A9%E3%82%A4%E3%83%95%20%E6%B8%A1%E8%BE%BA%E8%B2%9E%E5%A4%AB",
+        "apple_direct": true,
+        "netease_direct": false,
+        "qq_direct": false
+      },
+      "resonance_score": 111.42,
+      "review_text": "1977 年昭和黄金期经典，日系爵士萨克斯大师，温润悠扬的 Bossa 与都会爵士色调。",
+      "arrangement_note": "钢琴三重奏即兴 · 凌厉清脆的触键",
+      "moods": [
+        "午后咖啡",
+        "复古浪漫"
+      ]
+    },
+    {
+      "track_key": "間宮貴子::lovetrip",
+      "title": "LOVE TRIP",
+      "artist": "間宮貴子",
+      "display_artist": "間宮貴子",
+      "album": "LOVE TRIP",
+      "release_year": "1982",
+      "genre": "citypop",
+      "sub_genres": [],
+      "sources": [
+        "apple",
+        "netease"
+      ],
+      "source_ranks": {
+        "apple": {
+          "rank": 21,
+          "chart": "Apple Music 流派精选"
+        },
+        "netease": {
+          "rank": 19,
+          "chart": "网易云流派精选"
+        }
+      },
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/3a/2b/e83a2b42-b8a7-b821-32e4-912a2ee9bfec/23UMGIM09953.rgb.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/21/dc/8521dcbd-3f90-6150-7c65-4d445c0b031f/mzaf_1489591114926746723.plus.aac.p.m4a",
+      "duration_ms": 240920,
+      "anime_title": "",
+      "links": {
+        "apple": "https://music.apple.com/jp/album/love-trip/1671915477?i=1671915487&uo=4",
+        "netease": "https://music.163.com/#/song?id=28874348",
+        "qq": "https://y.qq.com/n/ryqq/search?w=LOVE%20TRIP%20%E9%96%93%E5%AE%AE%E8%B2%B4%E5%AD%90",
+        "apple_direct": true,
+        "netease_direct": true,
+        "qq_direct": false
+      },
+      "resonance_score": 149.13,
+      "review_text": "1982 年昭和黄金期经典，带着爵士灵魂底色的珍稀都市夜曲，低调却极其耐听。双平台同步推荐的热门之选。",
+      "arrangement_note": "放克 Slap 贝斯线 · 80s 复古合成器铜管",
+      "moods": [
+        "深夜微醺",
+        "雨夜漫步"
+      ]
+    },
+    {
+      "track_key": "suchmos::miree",
+      "title": "Miree",
+      "artist": "Suchmos",
+      "display_artist": "Suchmos",
+      "album": "THE BAY",
+      "release_year": "2015",
+      "genre": "j_rnb",
+      "sub_genres": [],
+      "sources": [
+        "apple",
+        "netease"
+      ],
+      "source_ranks": {
+        "apple": {
+          "rank": 21,
+          "chart": "Apple Music 流派精选"
+        },
+        "netease": {
+          "rank": 31,
+          "chart": "网易云流派精选"
+        }
+      },
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/70/56/91/70569108-0cc1-8714-b5bd-f4d22f329dd7/dj.npreumhe.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/bc/f4/d6bcf4ad-af0d-5bfb-8964-486950d5eb3e/mzaf_11663225324164275078.plus.aac.p.m4a",
+      "duration_ms": 242600,
+      "anime_title": "",
+      "links": {
+        "apple": "https://music.apple.com/jp/album/miree/1006497430?i=1006497438&uo=4",
+        "netease": "https://music.163.com/#/song?id=31477751",
+        "qq": "https://y.qq.com/n/ryqq/search?w=Miree%20Suchmos",
+        "apple_direct": true,
+        "netease_direct": true,
+        "qq_direct": false
+      },
+      "resonance_score": 144.01,
+      "review_text": "摩登放克贝斯与复古灵魂乐律动，充满横滨夜色气息。双平台同步推荐的热门之选。",
+      "arrangement_note": "Acid Jazz 律动 · 克制精致的器乐留白",
+      "moods": [
+        "都市兜风",
+        "深夜微醺"
+      ]
+    },
+    {
+      "track_key": "eve::aiyou",
+      "title": "AIYOU",
+      "artist": "Eve",
+      "display_artist": "Eve",
+      "album": "AIYOU - Single",
+      "release_year": "2026",
+      "genre": "anisong",
+      "sub_genres": [],
+      "sources": [
+        "apple",
+        "qq"
+      ],
+      "source_ranks": {
+        "apple": {
+          "rank": 24,
+          "chart": "Apple Music 流派精选"
+        },
+        "qq": {
+          "rank": 20,
+          "chart": "QQ音乐动漫榜"
+        }
+      },
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a2/7c/6b/a27c6b19-fd28-8d99-2fae-c324213515d0/4573623373876.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/91/9d/02919d45-e9c3-e60f-ac9b-b45d1173aecd/mzaf_4507834398239403482.plus.aac.p.m4a",
+      "duration_ms": 159896,
+      "anime_title": "",
+      "links": {
+        "apple": "https://music.apple.com/jp/album/aiyou/6811917350?i=6811917449&uo=4",
+        "netease": "https://music.163.com/#/search/m/?s=AIYOU%20Eve&type=1",
+        "qq": "https://y.qq.com/n/ryqq/songDetail/000hGsyZ2jvICp",
+        "apple_direct": true,
+        "netease_direct": false,
+        "qq_direct": true
+      },
+      "resonance_score": 139.98,
+      "review_text": "2026 年新鲜释出的热门新曲，阴郁华丽的摇滚编曲与少年感嗓音，动漫 OP 美学的现代范本。双平台同步推荐的热门之选。",
+      "arrangement_note": "热血摇滚编曲 · 令人上头的节奏钩子",
+      "moods": [
+        "燃系番剧",
+        "深夜微醺"
+      ]
+    },
+    {
+      "track_key": "official髭男dism::エバーグリーン",
+      "title": "エバーグリーン",
+      "artist": "Official髭男dism",
+      "display_artist": "Official髭男dism",
+      "album": "エバーグリーン - Single",
+      "release_year": "2026",
+      "genre": "jpop",
+      "sub_genres": [],
+      "sources": [
+        "apple",
+        "netease",
+        "qq"
+      ],
+      "source_ranks": {
+        "apple": {
+          "rank": 30,
+          "chart": "Apple Music 流派精选"
+        },
+        "netease": {
+          "rank": 28,
+          "chart": "网易云流派精选"
+        },
+        "qq": {
+          "rank": 13,
+          "chart": "QQ音乐日本榜"
+        }
+      },
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/67/47/eb674797-06be-54cd-76d4-1221575c54be/29859.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/52/78/ec5278fc-2ace-dfe6-6002-d9239d0754b3/mzaf_17562572375465023886.plus.aac.p.m4a",
+      "duration_ms": 350147,
+      "anime_title": "",
+      "links": {
+        "apple": "https://music.apple.com/jp/album/%E3%82%A8%E3%83%90%E3%83%BC%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3/6834199101?i=6834199103&uo=2",
+        "netease": "https://music.163.com/#/song?id=3460866995",
+        "qq": "https://y.qq.com/n/ryqq/songDetail/002hc8z347lhYr",
+        "apple_direct": true,
+        "netease_direct": true,
+        "qq_direct": true
+      },
+      "resonance_score": 186.75,
+      "review_text": "2026 年新鲜释出的热门新曲，蓝眼灵魂乐底色叠加高能钢琴流行，层次丰满且充满情绪张力。三大平台同时上榜共振，今日必听。",
+      "arrangement_note": "高密度现代编曲 · 抓耳转调副歌",
+      "moods": [
+        "清晨通勤",
+        "都市兜风"
+      ]
+    },
+    {
+      "track_key": "大橋純子::シルエット・ロマンス",
+      "title": "シルエット・ロマンス",
+      "artist": "大橋純子",
+      "display_artist": "大橋純子",
+      "album": "ゴールデン☆ベスト 大橋純子 シングルス",
+      "release_year": "2003",
+      "genre": "citypop",
+      "sub_genres": [],
+      "sources": [
+        "apple",
+        "netease"
+      ],
+      "source_ranks": {
+        "apple": {
+          "rank": 18,
+          "chart": "Apple Music 流派精选"
+        },
+        "netease": {
+          "rank": 28,
+          "chart": "网易云流派精选"
+        }
+      },
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/86/cd/64/86cd64c9-9ad5-eeec-aca8-74836625316d/00602498987292.rgb.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/fd/70/dbfd7048-4a26-c700-ea68-a880c789073c/mzaf_17469070604598844411.plus.aac.p.m4a",
+      "duration_ms": 280907,
+      "anime_title": "",
+      "links": {
+        "apple": "https://music.apple.com/jp/album/%E3%82%B7%E3%83%AB%E3%82%A8%E3%83%83%E3%83%88-%E3%83%AD%E3%83%9E%E3%83%B3%E3%82%B9/1443318308?i=1443318610&uo=4",
+        "netease": "https://music.163.com/#/song?id=463183981",
+        "qq": "https://y.qq.com/n/ryqq/search?w=%E3%82%B7%E3%83%AB%E3%82%A8%E3%83%83%E3%83%88%E3%83%BB%E3%83%AD%E3%83%9E%E3%83%B3%E3%82%B9%20%E5%A4%A7%E6%A9%8B%E7%B4%94%E5%AD%90",
+        "apple_direct": true,
+        "netease_direct": true,
+        "qq_direct": false
+      },
+      "resonance_score": 148.41,
+      "review_text": "2003 年世纪之交日系佳作，充满张力的都会灵魂嗓音与华丽管弦律动。双平台同步推荐的热门之选。",
+      "arrangement_note": "放克 Slap 贝斯线 · 80s 复古合成器铜管",
+      "moods": [
+        "深夜微醺",
+        "复古浪漫"
+      ]
+    },
+    {
+      "track_key": "h zettrio::beautifulflight",
+      "title": "Beautiful Flight",
+      "artist": "H ZETTRIO",
+      "display_artist": "H ZETTRIO",
+      "album": "Beautiful Flight",
+      "release_year": "2015",
+      "genre": "j_jazz",
+      "sub_genres": [],
+      "sources": [
+        "apple"
+      ],
+      "source_ranks": {
+        "apple": {
+          "rank": 18,
+          "chart": "Apple Music 流派精选"
+        }
+      },
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/4a/e3/ef/4ae3ef5e-58a3-f8a2-8dac-44e0ffe92237/beautiful_exciting.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2c/ac/45/2cac457d-af22-9f3d-bef7-06bbb0213100/mzaf_188564071349628103.plus.aac.p.m4a",
+      "duration_ms": 273693,
+      "anime_title": "",
+      "links": {
+        "apple": "https://music.apple.com/jp/album/beautiful-flight/1050895744?i=1050895832&uo=4",
+        "netease": "https://music.163.com/#/search/m/?s=Beautiful%20Flight%20H%20ZETTRIO&type=1",
+        "qq": "https://y.qq.com/n/ryqq/search?w=Beautiful%20Flight%20H%20ZETTRIO",
+        "apple_direct": true,
+        "netease_direct": false,
+        "qq_direct": false
+      },
+      "resonance_score": 105.28,
+      "review_text": "充满趣味与高超技巧的现代钢琴三重奏，节奏明快跳跃。",
+      "arrangement_note": "温暖采样节拍 · 萨克斯与钢琴交织",
+      "moods": [
+        "清晨通勤",
+        "午后咖啡"
+      ]
+    },
+    {
+      "track_key": "stuts::99steps",
+      "title": "99 Steps (feat. Kohjiya & Hana Hope)",
+      "artist": "STUTS",
+      "display_artist": "STUTS",
+      "album": "99 Steps - Single",
+      "release_year": "2025",
+      "genre": "j_rnb",
+      "sub_genres": [],
+      "sources": [
+        "apple",
+        "netease"
+      ],
+      "source_ranks": {
+        "apple": {
+          "rank": 18,
+          "chart": "Apple Music 流派精选"
+        },
+        "netease": {
+          "rank": 19,
+          "chart": "网易云流派精选"
+        }
+      },
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e7/be/39/e7be393f-238e-32ba-3abf-421bc99d4311/4580789707360.png/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b7/76/3e/b7763e27-c3ac-1bf8-1e6d-8986115b4e01/mzaf_17741016358263588594.plus.aac.p.m4a",
+      "duration_ms": 197871,
+      "anime_title": "",
+      "links": {
+        "apple": "https://music.apple.com/jp/album/99-steps-feat-kohjiya-hana-hope/1807914002?i=1807914003&uo=4",
+        "netease": "https://music.163.com/#/song?id=2708706688",
+        "qq": "https://y.qq.com/n/ryqq/search?w=99%20Steps%20%28feat.%20Kohjiya%20%26%20Hana%20Hope%29%20STUTS",
+        "apple_direct": true,
+        "netease_direct": true,
+        "qq_direct": false
+      },
+      "resonance_score": 143.26,
+      "review_text": "2025 年新鲜释出的热门新曲，MPC 采样节拍与温暖电钢交织的东京都市律动美学。双平台同步推荐的热门之选。",
+      "arrangement_note": "深夜都会节奏 · 层次细腻的人声叠录",
+      "moods": [
+        "深夜微醺",
+        "雨夜漫步"
+      ]
+    },
+    {
+      "track_key": "ayumu imazu::結び",
+      "title": "結び",
+      "artist": "Ayumu Imazu",
+      "display_artist": "Ayumu Imazu",
+      "album": "結び - Single",
+      "release_year": "2026",
+      "genre": "anisong",
+      "sub_genres": [],
+      "sources": [
+        "apple",
+        "qq"
+      ],
+      "source_ranks": {
+        "apple": {
+          "rank": 6,
+          "chart": "Apple Music JP Top"
+        },
+        "qq": {
+          "rank": 7,
+          "chart": "QQ音乐日本榜"
+        }
+      },
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/54/c5/aa54c5c6-e8e0-a701-6329-2c3a6fa228c2/26UM1IM20018.rgb.jpg/600x600bb.png",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/a1/7f/4aa17fa5-7dbf-676b-b2ea-3457c5a3572a/mzaf_11724755174598961644.plus.aac.p.m4a",
+      "duration_ms": 206000,
+      "anime_title": "",
+      "links": {
+        "apple": "https://music.apple.com/jp/album/%E7%B5%90%E3%81%B3/6817260750?i=6817260751&uo=2",
+        "netease": "https://music.163.com/#/search/m/?s=%E7%B5%90%E3%81%B3%20Ayumu%20Imazu&type=1",
+        "qq": "https://y.qq.com/n/ryqq/songDetail/003C5UyB2zrotQ",
+        "apple_direct": true,
+        "netease_direct": false,
+        "qq_direct": true
+      },
+      "resonance_score": 135.29,
+      "review_text": "2026 年新鲜释出的热门新曲，高音乐性番剧主题曲、剧场版插曲与燃系名曲。双平台同步推荐的热门之选。",
+      "arrangement_note": "疾走钢琴与失真吉他 · 强情绪副歌爆发",
+      "moods": [
+        "燃系番剧",
+        "清晨通勤"
+      ]
+    },
+    {
+      "track_key": "mrs. green apple::brandnew",
+      "title": "Brand New",
+      "artist": "Mrs. GREEN APPLE",
+      "display_artist": "Mrs. GREEN APPLE",
+      "album": "Brand New - Single",
+      "release_year": "2026",
+      "genre": "jpop",
+      "sub_genres": [],
+      "sources": [
+        "apple",
+        "qq"
+      ],
+      "source_ranks": {
+        "apple": {
+          "rank": 14,
+          "chart": "Apple Music JP Top"
+        },
+        "qq": {
+          "rank": 48,
+          "chart": "QQ音乐日本榜"
+        }
+      },
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/a0/b6/41a0b6b9-a720-25e5-fc69-7e9c3ca1296e/26UMGIM73217.rgb.jpg/600x600bb.png",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/b9/e2/86b9e295-d9f1-d53d-c4f5-5335ac7127b2/mzaf_13409156314119121134.plus.aac.p.m4a",
+      "duration_ms": 211000,
+      "anime_title": "",
+      "links": {
+        "apple": "https://music.apple.com/jp/album/brand-new/6788211807?i=6788211810&uo=2",
+        "netease": "https://music.163.com/#/search/m/?s=Brand%20New%20Mrs.%20GREEN%20APPLE&type=1",
+        "qq": "https://y.qq.com/n/ryqq/songDetail/0047wDOQ49Hy9a",
+        "apple_direct": true,
+        "netease_direct": false,
+        "qq_direct": true
+      },
+      "resonance_score": 145.75,
+      "review_text": "2026 年新鲜释出的热门新曲，华丽丰沛的编曲与耀眼高音，充满戏剧张力的现代 J-Pop。双平台同步推荐的热门之选。",
+      "arrangement_note": "东京独立摇滚吉他 · 精致律动骨架",
+      "moods": [
+        "清晨通勤",
+        "都市兜风"
+      ]
+    },
+    {
+      "track_key": "竹内まりや::駅",
+      "title": "駅",
+      "artist": "竹内まりや",
+      "display_artist": "竹内まりや",
+      "album": "Expressions (MOON Version)",
+      "release_year": "1994",
+      "genre": "citypop",
+      "sub_genres": [],
+      "sources": [
+        "apple",
+        "netease"
+      ],
+      "source_ranks": {
+        "apple": {
+          "rank": 21,
+          "chart": "Apple Music 流派精选"
+        },
+        "netease": {
+          "rank": 28,
+          "chart": "网易云流派精选"
+        }
+      },
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1b/bf/7d/1bbf7d0d-fe41-4e4b-29d0-7feb373a9e4c/190295078515.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/72/93/577293ed-66ce-f5db-48f6-588d039ef24b/mzaf_557021119453369687.plus.aac.p.m4a",
+      "duration_ms": 290507,
+      "anime_title": "",
+      "links": {
+        "apple": "https://music.apple.com/jp/album/%E9%A7%85/1541673202?i=1541673404&uo=4",
+        "netease": "https://music.163.com/#/song?id=22794451",
+        "qq": "https://y.qq.com/n/ryqq/search?w=%E9%A7%85%20%E7%AB%B9%E5%86%85%E3%81%BE%E3%82%8A%E3%82%84",
+        "apple_direct": true,
+        "netease_direct": true,
+        "qq_direct": false
+      },
+      "resonance_score": 147.93,
+      "review_text": "1994 年世纪之交日系佳作，丝滑都会旋律里藏着 80 年代东京街角的微醺光泽。双平台同步推荐的热门之选。",
+      "arrangement_note": "丝滑都会和声 · 宽阔混响鼓组",
+      "moods": [
+        "复古浪漫",
+        "深夜微醺"
+      ]
+    },
+    {
+      "track_key": "八神純子::みずいろの雨",
+      "title": "みずいろの雨",
+      "artist": "八神純子",
+      "display_artist": "八神純子",
+      "album": "素顔の私",
+      "release_year": "1979",
+      "genre": "citypop",
+      "sub_genres": [],
+      "sources": [
+        "apple",
+        "netease"
+      ],
+      "source_ranks": {
+        "apple": {
+          "rank": 18,
+          "chart": "Apple Music 流派精选"
+        },
+        "netease": {
+          "rank": 19,
+          "chart": "网易云流派精选"
+        }
+      },
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Features/14/68/c9/dj.ttnxhilh.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/9f/09/c19f099d-d664-fd30-7ba5-f1b4196a62a9/mzaf_375387630343350974.plus.aac.p.m4a",
+      "duration_ms": 209640,
+      "anime_title": "",
+      "links": {
+        "apple": "https://music.apple.com/jp/album/%E3%81%BF%E3%81%9A%E3%81%84%E3%82%8D%E3%81%AE%E9%9B%A8/74879316?i=74877644&uo=4",
+        "netease": "https://music.163.com/#/song?id=674499",
+        "qq": "https://y.qq.com/n/ryqq/search?w=%E3%81%BF%E3%81%9A%E3%81%84%E3%82%8D%E3%81%AE%E9%9B%A8%20%E5%85%AB%E7%A5%9E%E7%B4%94%E5%AD%90",
+        "apple_direct": true,
+        "netease_direct": true,
+        "qq_direct": false
+      },
+      "resonance_score": 139.62,
+      "review_text": "1979 年昭和黄金期经典，清亮高音穿梭在优雅的合成器与城市夜风之中。双平台同步推荐的热门之选。",
+      "arrangement_note": "昭和海滨律动 · 轻盈弦乐点缀",
+      "moods": [
+        "都市兜风",
+        "复古浪漫"
+      ]
+    },
+    {
+      "track_key": "宇多田ヒカル::onelastkiss",
+      "title": "One Last Kiss",
+      "artist": "宇多田ヒカル",
+      "display_artist": "宇多田ヒカル",
+      "album": "One Last Kiss",
+      "release_year": "2021",
+      "genre": "j_rnb",
+      "sub_genres": [],
+      "sources": [
+        "apple",
+        "netease"
+      ],
+      "source_ranks": {
+        "apple": {
+          "rank": 27,
+          "chart": "Apple Music 流派精选"
+        },
+        "netease": {
+          "rank": 25,
+          "chart": "网易云流派精选"
+        }
+      },
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e2/2c/0d/e22c0db8-27f6-7dc3-2d49-3a6e95e827fb/4547366488920.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/f3/c4/51f3c441-2097-eeb6-ea8e-631971f51139/mzaf_10015068279994557495.plus.aac.p.m4a",
+      "duration_ms": 252027,
+      "anime_title": "",
+      "links": {
+        "apple": "https://music.apple.com/jp/album/one-last-kiss/1542953969?i=1542953977&uo=4",
+        "netease": "https://music.163.com/#/song?id=1824020871",
+        "qq": "https://y.qq.com/n/ryqq/search?w=One%20Last%20Kiss%20%E5%AE%87%E5%A4%9A%E7%94%B0%E3%83%92%E3%82%AB%E3%83%AB",
+        "apple_direct": true,
+        "netease_direct": true,
+        "qq_direct": false
+      },
+      "resonance_score": 141.33,
+      "review_text": "冷冽通透的节奏设计与深邃低音，定义了一代日系 R&B 审美。双平台同步推荐的热门之选。",
+      "arrangement_note": "深沉 Sub-Bass · 慵懒切分鼓点",
+      "moods": [
+        "深夜微醺",
+        "雨夜漫步"
+      ]
+    },
+    {
+      "track_key": "ヨルシカ::雲を抜け風下へ私だけ",
+      "title": "雲を抜け風下へ私だけ",
+      "artist": "ヨルシカ",
+      "display_artist": "ヨルシカ",
+      "album": "雲を抜け風下へ私だけ - Single",
+      "release_year": "2026",
+      "genre": "jpop",
+      "sub_genres": [
+        "anisong"
+      ],
+      "sources": [
+        "apple",
+        "qq"
+      ],
+      "source_ranks": {
+        "apple": {
+          "rank": 18,
+          "chart": "Apple Music 流派精选"
+        },
+        "qq": {
+          "rank": 10,
+          "chart": "QQ音乐动漫榜"
+        }
+      },
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4b/1b/25/4b1b2572-0dc9-7c83-1e56-ce3354ead351/26UM1IM20044.rgb.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/5d/5d/325d5d00-ce73-9a7a-6fb7-4761d7a5b029/mzaf_9142005700672317106.plus.aac.p.m4a",
+      "duration_ms": 238398,
+      "anime_title": "",
+      "links": {
+        "apple": "https://music.apple.com/jp/album/%E9%9B%B2%E3%82%92%E6%8A%9C%E3%81%91%E9%A2%A8%E4%B8%8B%E3%81%B8%E7%A7%81%E3%81%A0%E3%81%91/6817316270?i=6817316271&uo=2",
+        "netease": "https://music.163.com/#/search/m/?s=%E9%9B%B2%E3%82%92%E6%8A%9C%E3%81%91%E9%A2%A8%E4%B8%8B%E3%81%B8%E7%A7%81%E3%81%A0%E3%81%91%20%E3%83%A8%E3%83%AB%E3%82%B7%E3%82%AB&type=1",
+        "qq": "https://y.qq.com/n/ryqq/songDetail/001UsFL62ogT42",
+        "apple_direct": true,
+        "netease_direct": false,
+        "qq_direct": true
+      },
+      "resonance_score": 140.87,
+      "review_text": "2026 年新鲜释出的热门新曲，清爽吉他扫弦与文学叙事感并存，夏末黄昏般的透明听感。双平台同步推荐的热门之选。",
+      "arrangement_note": "东京独立摇滚吉他 · 精致律动骨架",
+      "moods": [
+        "雨夜漫步",
+        "午后咖啡"
+      ]
+    },
+    {
+      "track_key": "幾田りら::haze",
+      "title": "haze",
+      "artist": "幾田りら",
+      "display_artist": "幾田りら",
+      "album": "haze - Single",
+      "release_year": "2026",
+      "genre": "anisong",
+      "sub_genres": [],
+      "sources": [
+        "apple",
+        "qq"
+      ],
+      "source_ranks": {
+        "apple": {
+          "rank": 47,
+          "chart": "Apple Music JP Top"
+        },
+        "qq": {
+          "rank": 31,
+          "chart": "QQ音乐日本榜"
+        }
+      },
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/0b/05/3a0b05b7-1fc9-da74-70e0-9c7c01c5a7fb/711641550754.jpg/600x600bb.png",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/a6/2e/3ba62e47-dc17-057b-90cf-6685186a60c2/mzaf_14621346763353203964.plus.aac.p.m4a",
+      "duration_ms": 242000,
+      "anime_title": "",
+      "links": {
+        "apple": "https://music.apple.com/jp/album/haze/6847280968?i=6847281363&uo=2",
+        "netease": "https://music.163.com/#/search/m/?s=haze%20%E5%B9%BE%E7%94%B0%E3%82%8A%E3%82%89&type=1",
+        "qq": "https://y.qq.com/n/ryqq/songDetail/0044Kk6w3BiOvE",
+        "apple_direct": true,
+        "netease_direct": false,
+        "qq_direct": true
+      },
+      "resonance_score": 110.88,
+      "review_text": "2026 年新鲜释出的热门新曲，高音乐性番剧主题曲、剧场版插曲与燃系名曲。双平台同步推荐的热门之选。",
+      "arrangement_note": "高能节拍切入 · 极具辨识度的日系人声张力",
+      "moods": [
+        "燃系番剧",
+        "清晨通勤"
+      ]
+    },
+    {
+      "track_key": "casiopea::fightman",
+      "title": "FIGHTMAN",
+      "artist": "Casiopea",
+      "display_artist": "Casiopea",
+      "album": "FULL COLORS",
+      "release_year": "1991",
+      "genre": "j_jazz",
+      "sub_genres": [],
+      "sources": [
+        "netease"
+      ],
+      "source_ranks": {
+        "netease": {
+          "rank": 19,
+          "chart": "网易云流派精选"
+        }
+      },
+      "cover_url": "https://p1.music.126.net/8-4l6b2ZsQgS4Zqk8q31JQ==/109951172054097794.jpg?param=500y500",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/7d/23/687d23e8-d7bd-6970-b48e-448300d2f65c/mzaf_3184042490725168734.plus.aac.p.m4a",
+      "duration_ms": 196893,
+      "anime_title": "",
+      "links": {
+        "apple": "https://music.apple.com/jp/album/fightman/1801654180?i=1801654521&uo=4",
+        "netease": "https://music.163.com/#/song?id=22739829",
+        "qq": "https://y.qq.com/n/ryqq/search?w=FIGHTMAN%20Casiopea",
+        "apple_direct": true,
+        "netease_direct": true,
+        "qq_direct": false
+      },
+      "resonance_score": 99.53,
+      "review_text": "1991 年世纪之交日系佳作，日本融合爵士巅峰之作，令人肾上腺素飙升的丝滑电吉他与贝斯。",
+      "arrangement_note": "Club Jazz 疾走鼓点 · 鲜活现场空间感",
+      "moods": [
+        "都市兜风",
+        "清晨通勤"
+      ]
+    },
+    {
+      "track_key": "一十三十一::恋は思いのまま",
+      "title": "恋は思いのまま",
+      "artist": "一十三十一",
+      "display_artist": "一十三十一",
+      "album": "City Dive",
+      "release_year": "2012",
+      "genre": "citypop",
+      "sub_genres": [],
+      "sources": [
+        "apple",
+        "netease"
+      ],
+      "source_ranks": {
+        "apple": {
+          "rank": 24,
+          "chart": "Apple Music 流派精选"
+        },
+        "netease": {
+          "rank": 31,
+          "chart": "网易云流派精选"
+        }
+      },
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a3/c4/c2/a3c4c2ee-c36b-7c0e-ead0-51ef512c77b2/HBRJ-1004.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/d1/95/47d19573-e0c4-f9ec-dcd2-a053a706a57a/mzaf_14081798864969800615.plus.aac.p.m4a",
+      "duration_ms": 293067,
+      "anime_title": "",
+      "links": {
+        "apple": "https://music.apple.com/jp/album/%E6%81%8B%E3%81%AF%E6%80%9D%E3%81%84%E3%81%AE%E3%81%BE%E3%81%BE/533777231?i=533777442&uo=4",
+        "netease": "https://music.163.com/#/song?id=578842",
+        "qq": "https://y.qq.com/n/ryqq/search?w=%E6%81%8B%E3%81%AF%E6%80%9D%E3%81%84%E3%81%AE%E3%81%BE%E3%81%BE%20%E4%B8%80%E5%8D%81%E4%B8%89%E5%8D%81%E4%B8%80",
+        "apple_direct": true,
+        "netease_direct": true,
+        "qq_direct": false
+      },
+      "resonance_score": 138.38,
+      "review_text": "现代 Neo City Pop 代表，慵懒而精致的都会夜游配乐。双平台同步推荐的热门之选。",
+      "arrangement_note": "清脆切分电吉他 · 暖色调 Rhodes 电钢",
+      "moods": [
+        "深夜微醺",
+        "都市兜风"
+      ]
+    },
+    {
+      "track_key": "iri::会いたいわ",
+      "title": "会いたいわ",
+      "artist": "iri",
+      "display_artist": "iri",
+      "album": "life ep",
+      "release_year": "2017",
+      "genre": "j_rnb",
+      "sub_genres": [],
+      "sources": [
+        "apple",
+        "netease"
+      ],
+      "source_ranks": {
+        "apple": {
+          "rank": 21,
+          "chart": "Apple Music 流派精选"
+        },
+        "netease": {
+          "rank": 28,
+          "chart": "网易云流派精选"
+        }
+      },
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/02/1c/d9/021cd9f1-0a87-7271-4694-ae2918e3e6a2/VEATP-34863.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/06/95/920695ae-5b5d-4d11-132b-6490458cb479/mzaf_16848232041230867826.plus.aac.p.m4a",
+      "duration_ms": 268320,
+      "anime_title": "",
+      "links": {
+        "apple": "https://music.apple.com/jp/album/%E4%BC%9A%E3%81%84%E3%81%9F%E3%81%84%E3%82%8F/1308129939?i=1308129945&uo=4",
+        "netease": "https://music.163.com/#/song?id=521458041",
+        "qq": "https://y.qq.com/n/ryqq/search?w=%E4%BC%9A%E3%81%84%E3%81%9F%E3%81%84%E3%82%8F%20iri",
+        "apple_direct": true,
+        "netease_direct": true,
+        "qq_direct": false
+      },
+      "resonance_score": 140.32,
+      "review_text": "醇厚低沉的女中音搭配利落节拍，极具东京街头时尚质感。双平台同步推荐的热门之选。",
+      "arrangement_note": "丝滑 Neo-Soul 假音 · 温暖电钢铺底",
+      "moods": [
+        "都市兜风",
+        "深夜微醺"
+      ]
+    },
+    {
+      "track_key": "澤野弘之::callofsilence",
+      "title": "Call of Silence",
+      "artist": "澤野弘之",
+      "display_artist": "澤野弘之",
+      "album": "TVアニメ「進撃の巨人」Season 2 オリジナルサウンドトラック",
+      "release_year": "2017",
+      "genre": "anisong",
+      "sub_genres": [],
+      "sources": [
+        "apple"
+      ],
+      "source_ranks": {
+        "apple": {
+          "rank": 18,
+          "chart": "Apple Music 流派精选"
+        }
+      },
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music19/v4/d7/97/08/d797084f-05bf-197c-0aee-56480ee60380/PCCG_01615.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/59/64/765964cb-e2b8-ade6-2da7-b763e690bc4b/mzaf_14367184108675549599.plus.aac.p.m4a",
+      "duration_ms": 178213,
+      "anime_title": "日本动画主题曲 / OST",
+      "links": {
+        "apple": "https://music.apple.com/jp/album/call-of-silence/1239706770?i=1239706932&uo=4",
+        "netease": "https://music.163.com/#/search/m/?s=Call%20of%20Silence%20%E6%BE%A4%E9%87%8E%E5%BC%98%E4%B9%8B&type=1",
+        "qq": "https://y.qq.com/n/ryqq/search?w=Call%20of%20Silence%20%E6%BE%A4%E9%87%8E%E5%BC%98%E4%B9%8B",
+        "apple_direct": true,
+        "netease_direct": false,
+        "qq_direct": false
+      },
+      "resonance_score": 109.31,
+      "review_text": "日本动画主题曲 / OST代表曲目，标志性管弦电子核与震撼副歌爆发，番剧史诗名场面制造机。",
+      "arrangement_note": "高能节拍切入 · 极具辨识度的日系人声张力",
+      "moods": [
+        "燃系番剧",
+        "深夜微醺"
+      ]
+    },
+    {
+      "track_key": "vaundy::しわあわせ",
+      "title": "しわあわせ",
+      "artist": "Vaundy",
+      "display_artist": "Vaundy",
+      "album": "しわあわせ - Single",
+      "release_year": "2021",
+      "genre": "jpop",
+      "sub_genres": [],
+      "sources": [
+        "apple"
+      ],
+      "source_ranks": {
+        "apple": {
+          "rank": 8,
+          "chart": "Apple Music JP Top"
+        }
+      },
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/26/7f/ca/267fca78-32f8-1504-95fe-d74245126abe/197189907456.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/d0/b9/42d0b93c-b4fd-ac9b-846b-d781da7ade0c/mzaf_2954939627690098340.plus.aac.p.m4a",
+      "duration_ms": 278250,
+      "anime_title": "",
+      "links": {
+        "apple": "https://music.apple.com/jp/album/%E3%81%97%E3%82%8F%E3%81%82%E3%82%8F%E3%81%9B/1706829225?i=1706829387&uo=2",
+        "netease": "https://music.163.com/#/search/m/?s=%E3%81%97%E3%82%8F%E3%81%82%E3%82%8F%E3%81%9B%20Vaundy&type=1",
+        "qq": "https://y.qq.com/n/ryqq/search?w=%E3%81%97%E3%82%8F%E3%81%82%E3%82%8F%E3%81%9B%20Vaundy",
+        "apple_direct": true,
+        "netease_direct": false,
+        "qq_direct": false
+      },
+      "resonance_score": 114.69,
+      "review_text": "鬼才级全能编曲与抓耳副歌，把复古摇滚与现代流行无缝融合。",
+      "arrangement_note": "复古律动融合 · 清晰通透的混音层次",
+      "moods": [
+        "都市兜风",
+        "清晨通勤"
+      ]
+    },
+    {
+      "track_key": "杏里::悲しみがとまらない",
+      "title": "悲しみがとまらない",
+      "artist": "杏里",
+      "display_artist": "杏里",
+      "album": "ANRI the BEST",
+      "release_year": "1983",
+      "genre": "citypop",
+      "sub_genres": [],
+      "sources": [
+        "apple"
+      ],
+      "source_ranks": {
+        "apple": {
+          "rank": 18,
+          "chart": "Apple Music 流派精选"
+        }
+      },
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1b/0a/a5/1b0aa567-2de3-0171-d2de-e8617c488eb7/mzi.jremuqwf.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/cc/5b/dfcc5be6-8b38-05d2-7385-3b146be35999/mzaf_15811032001759447793.plus.aac.p.m4a",
+      "duration_ms": 264600,
+      "anime_title": "",
+      "links": {
+        "apple": "https://music.apple.com/jp/album/%E6%82%B2%E3%81%97%E3%81%BF%E3%81%8C%E3%81%A8%E3%81%BE%E3%82%89%E3%81%AA%E3%81%84/142508061?i=142542806&uo=4",
+        "netease": "https://music.163.com/#/search/m/?s=%E6%82%B2%E3%81%97%E3%81%BF%E3%81%8C%E3%81%A8%E3%81%BE%E3%82%89%E3%81%AA%E3%81%84%20%E6%9D%8F%E9%87%8C&type=1",
+        "qq": "https://y.qq.com/n/ryqq/search?w=%E6%82%B2%E3%81%97%E3%81%BF%E3%81%8C%E3%81%A8%E3%81%BE%E3%82%89%E3%81%AA%E3%81%84%20%E6%9D%8F%E9%87%8C",
+        "apple_direct": true,
+        "netease_direct": false,
+        "qq_direct": false
+      },
+      "resonance_score": 108.1,
+      "review_text": "1983 年昭和黄金期经典，海风、合成器与夏日黄昏感拉满的爽朗 City Pop。",
+      "arrangement_note": "清脆切分电吉他 · 暖色调 Rhodes 电钢",
+      "moods": [
+        "都市兜风",
+        "复古浪漫"
+      ]
+    },
+    {
+      "track_key": "カシオペア::朝焼け",
+      "title": "朝焼け",
+      "artist": "カシオペア",
+      "display_artist": "カシオペア",
+      "album": "EYES OF THE MIND",
+      "release_year": "1981",
+      "genre": "j_jazz",
+      "sub_genres": [],
+      "sources": [
+        "apple"
+      ],
+      "source_ranks": {
+        "apple": {
+          "rank": 21,
+          "chart": "Apple Music 流派精选"
+        }
+      },
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6a/00/ea/6a00ea21-3c38-7e7b-6ace-b146a136150d/4582290413983.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/b5/89/83b589fe-078e-8516-990f-55f4d49284f4/mzaf_2992575020254179841.plus.aac.p.m4a",
+      "duration_ms": 234267,
+      "anime_title": "",
+      "links": {
+        "apple": "https://music.apple.com/jp/album/%E6%9C%9D%E7%84%BC%E3%81%91/1535034796?i=1535034807&uo=4",
+        "netease": "https://music.163.com/#/search/m/?s=%E6%9C%9D%E7%84%BC%E3%81%91%20%E3%82%AB%E3%82%B7%E3%82%AA%E3%83%9A%E3%82%A2&type=1",
+        "qq": "https://y.qq.com/n/ryqq/search?w=%E6%9C%9D%E7%84%BC%E3%81%91%20%E3%82%AB%E3%82%B7%E3%82%AA%E3%83%9A%E3%82%A2",
+        "apple_direct": true,
+        "netease_direct": false,
+        "qq_direct": false
+      },
+      "resonance_score": 86.15,
+      "review_text": "1981 年昭和黄金期经典，涩谷爵士喫茶、融合爵士与钢琴三重奏。",
+      "arrangement_note": "日系融合爵士 · 丝滑贝斯与吉他对话",
+      "moods": [
+        "深夜微醺",
+        "午后咖啡"
+      ]
+    },
+    {
+      "track_key": "藤井風::満ちてゆく",
+      "title": "満ちてゆく",
+      "artist": "藤井風",
+      "display_artist": "藤井風",
+      "album": "満ちてゆく",
+      "release_year": "2024",
+      "genre": "j_rnb",
+      "sub_genres": [],
+      "sources": [
+        "netease"
+      ],
+      "source_ranks": {
+        "netease": {
+          "rank": 19,
+          "chart": "网易云流派精选"
+        }
+      },
+      "cover_url": "https://p1.music.126.net/EJbqC_DxFt34hHI_b1wa8A==/109951169411341819.jpg?param=500y500",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/3e/32/973e3246-62f8-08ff-4ccb-0852fa1858db/mzaf_11501753756350634732.plus.aac.p.m4a",
+      "duration_ms": 310997,
+      "anime_title": "",
+      "links": {
+        "apple": "https://music.apple.com/jp/album/%E6%BA%80%E3%81%A1%E3%81%A6%E3%82%86%E3%81%8F/1733129984?i=1733130377&uo=4",
+        "netease": "https://music.163.com/#/song?id=2135625944",
+        "qq": "https://y.qq.com/n/ryqq/search?w=%E6%BA%80%E3%81%A1%E3%81%A6%E3%82%86%E3%81%8F%20%E8%97%A4%E4%BA%95%E9%A2%A8",
+        "apple_direct": true,
+        "netease_direct": true,
+        "qq_direct": false
+      },
+      "resonance_score": 96.38,
+      "review_text": "2024 年新鲜释出的热门新曲，爵士钢琴根基叠加丝滑灵魂乐唱腔，松弛自由又极具感染力。",
+      "arrangement_note": "Acid Jazz 律动 · 克制精致的器乐留白",
+      "moods": [
+        "深夜微醺",
+        "午后咖啡"
+      ]
+    },
+    {
+      "track_key": "坂本真綾::躍動",
+      "title": "躍動",
+      "artist": "坂本真綾",
+      "display_artist": "坂本真綾",
+      "album": "躍動 - Single",
+      "release_year": "2020",
+      "genre": "anisong",
+      "sub_genres": [],
+      "sources": [
+        "apple"
+      ],
+      "source_ranks": {
+        "apple": {
+          "rank": 21,
+          "chart": "Apple Music 流派精选"
+        }
+      },
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/62/5b/16/625b165d-15cf-85ab-9b11-e8cafb659e37/VEATP-37556.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/b5/a9/8eb5a9e0-5bd1-aad1-dd07-677948960e50/mzaf_12449639648141818708.plus.aac.p.m4a",
+      "duration_ms": 249067,
+      "anime_title": "",
+      "links": {
+        "apple": "https://music.apple.com/jp/album/%E8%BA%8D%E5%8B%95/1524242314?i=1524242315&uo=4",
+        "netease": "https://music.163.com/#/search/m/?s=%E8%BA%8D%E5%8B%95%20%E5%9D%82%E6%9C%AC%E7%9C%9F%E7%B6%BE&type=1",
+        "qq": "https://y.qq.com/n/ryqq/search?w=%E8%BA%8D%E5%8B%95%20%E5%9D%82%E6%9C%AC%E7%9C%9F%E7%B6%BE",
+        "apple_direct": true,
+        "netease_direct": false,
+        "qq_direct": false
+      },
+      "resonance_score": 109.27,
+      "review_text": "清澈知性又富有戏剧感的声线，堪称日系动画音乐的艺术瑰宝。",
+      "arrangement_note": "热血摇滚编曲 · 令人上头的节奏钩子",
+      "moods": [
+        "燃系番剧",
+        "午后咖啡"
+      ]
+    },
+    {
+      "track_key": "東京事変::群青日和",
+      "title": "群青日和",
+      "artist": "東京事変",
+      "display_artist": "東京事変",
+      "album": "教育",
+      "release_year": "2004",
+      "genre": "jpop",
+      "sub_genres": [],
+      "sources": [
+        "apple"
+      ],
+      "source_ranks": {
+        "apple": {
+          "rank": 18,
+          "chart": "Apple Music 流派精选"
+        }
+      },
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/df/a2/f3/dfa2f3af-8efc-a324-4e3b-eefa4db1fb1c/00600406798046.rgb.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/eb/9e/1aeb9e8c-5064-74bf-6297-223afbf78c60/mzaf_17074523400246625594.plus.aac.p.m4a",
+      "duration_ms": 213267,
+      "anime_title": "",
+      "links": {
+        "apple": "https://music.apple.com/jp/album/%E7%BE%A4%E9%9D%92%E6%97%A5%E5%92%8C/1440763800?i=1440764153&uo=4",
+        "netease": "https://music.163.com/#/search/m/?s=%E7%BE%A4%E9%9D%92%E6%97%A5%E5%92%8C%20%E6%9D%B1%E4%BA%AC%E4%BA%8B%E5%A4%89&type=1",
+        "qq": "https://y.qq.com/n/ryqq/search?w=%E7%BE%A4%E9%9D%92%E6%97%A5%E5%92%8C%20%E6%9D%B1%E4%BA%AC%E4%BA%8B%E5%A4%89",
+        "apple_direct": true,
+        "netease_direct": false,
+        "qq_direct": false
+      },
+      "resonance_score": 113.16,
+      "review_text": "2004 年世纪之交日系佳作，爵士摇滚底色与华丽管弦碰撞，极高演奏水准的都会摇滚流行。",
+      "arrangement_note": "高密度现代编曲 · 抓耳转调副歌",
+      "moods": [
+        "深夜微醺",
+        "都市兜风"
+      ]
+    },
+    {
+      "track_key": "lamp::恋人へ",
+      "title": "恋人へ",
+      "artist": "Lamp",
+      "display_artist": "Lamp",
+      "album": "恋人へ",
+      "release_year": "2004",
+      "genre": "citypop",
+      "sub_genres": [],
+      "sources": [
+        "netease"
+      ],
+      "source_ranks": {
+        "netease": {
+          "rank": 19,
+          "chart": "网易云流派精选"
+        }
+      },
+      "cover_url": "https://p1.music.126.net/zp_40v8e6xTh-5DWvL6wwg==/109951172245391924.jpg?param=500y500",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/6f/37/fe6f3733-df52-9081-fc02-e0b942a4fd43/mzaf_11250439291766693458.plus.aac.p.m4a",
+      "duration_ms": 75053,
+      "anime_title": "",
+      "links": {
+        "apple": "https://music.apple.com/jp/album/%E6%81%8B%E4%BA%BA%E3%81%B8/1486281113?i=1486281115&uo=4",
+        "netease": "https://music.163.com/#/song?id=25723361",
+        "qq": "https://y.qq.com/n/ryqq/search?w=%E6%81%8B%E4%BA%BA%E3%81%B8%20Lamp",
+        "apple_direct": true,
+        "netease_direct": true,
+        "qq_direct": false
+      },
+      "resonance_score": 103.12,
+      "review_text": "2004 年世纪之交日系佳作，将 Bossa Nova、爵士和声与新世纪 City Pop 揉成温柔梦境。",
+      "arrangement_note": "放克 Slap 贝斯线 · 80s 复古合成器铜管",
+      "moods": [
+        "午后咖啡",
+        "雨夜漫步"
+      ]
+    }
+  ],
+  "updated_at": "2026-12-29T13:19:16+08:00"
+}

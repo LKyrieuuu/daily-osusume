@@ -1,5 +1,5 @@
 {
-  "today": "2026-12-28",
+  "today": "2026-12-29",
   "genres": [
     {
       "id": "citypop",
@@ -68,6 +68,15 @@
   ],
   "refresh_schedule": "08:00",
   "archives": [
+    {
+      "date": "2026-12-29",
+      "title": "下北泽与表参道的声景交错",
+      "subtitle": "Shimokitazawa to Omotesando",
+      "updated_at": "2026-12-29T13:19:16+08:00",
+      "ai_powered": false,
+      "track_count": 30,
+      "lead_cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cd/4e/ea/cd4eeac8-b592-e933-6b6b-f928afab15ae/mzi.rjmkypgd.jpg/600x600bb.jpg"
+    },
     {
       "date": "2026-12-28",
       "title": "青山唱片架上的五色光影",
