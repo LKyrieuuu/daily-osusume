@@ -1,5 +1,5 @@
 {
-  "today": "2027-01-01",
+  "today": "2027-01-02",
   "genres": [
     {
       "id": "citypop",
@@ -68,6 +68,15 @@
   ],
   "refresh_schedule": "08:00",
   "archives": [
+    {
+      "date": "2027-01-02",
+      "title": "青山唱片架上的五色光影",
+      "subtitle": "Aoyama Five-Genre Selection",
+      "updated_at": "2027-01-02T12:06:53+08:00",
+      "ai_powered": false,
+      "track_count": 30,
+      "lead_cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/3a/2b/e83a2b42-b8a7-b821-32e4-912a2ee9bfec/23UMGIM09953.rgb.jpg/600x600bb.jpg"
+    },
     {
       "date": "2027-01-01",
       "title": "青山唱片架上的五色光影",
